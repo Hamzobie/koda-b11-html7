@@ -20,7 +20,7 @@ body{
     margin-inline:auto ;
     display: grid;
     gap: 20px;
-    border-radius: 44px;
+    border-radius: 50px;
 }
 .calc-button{
     display: grid;
