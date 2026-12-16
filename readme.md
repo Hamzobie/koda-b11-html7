@@ -4,7 +4,7 @@
 
 After learning using flexbox now we were trying to make a calculator using grid and this is what i made for the task:
 
-![calc](img/Screenshot%202026-12-16%20at%2017-14-30%20Creating%20Calculator%20UI%20using%20Grid.png)
+![calc](img/Screenshot%202026-12-16%20at%2021-38-30%20Creating%20Calculator%20UI%20using%20Grid.png)
 
 And this is the reference
 
