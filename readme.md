@@ -9,3 +9,10 @@ After learning using flexbox now we were trying to make a calculator using grid 
 And this is the reference
 
 ![reff](img/d55006a4614fcc451726d473491cc29d.jpg)
+
+# ADD DOM into the task
+## Add functionality to the calculator
+
+after we learn about event listener in DOM now we have task to make this calculator task to have functionality like one. and here my result
+
+![count](img/calculator.gif)
