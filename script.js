@@ -20,8 +20,9 @@ calButton.forEach((btn)=>{
                 result.textContent = result.textContent.slice(0,-1)
             }else if(press == "="){
                 result.textContent = eval(result.textContent)
-            }
-            else if(press !== "Del" ){
+            }else if(press == "%"){
+                result.textContent = eval(result.textContent)/100
+            }else if(press !== "Del" ){
                 result.textContent += press
             }
         }
