@@ -1,6 +1,6 @@
 const calButton = document.querySelectorAll("button")
 const result = document.querySelector("h2")
-let operation = 0
+
 
 calButton.forEach((btn)=>{
     btn.addEventListener("click",function(button){
